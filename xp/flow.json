@@ -1,6 +1,6 @@
 {
   "name": "xp",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "languages": "languages",
   "offStage": "[OFFTOP]",
   "chats": {
@@ -14,7 +14,8 @@
     },
     "story": {
       "path": "stories/{story}/{author}/chat.jsonl",
-      "rules": "FLOW.{lang}.md",
+      "rules": ["FLOW.{lang}.md", "roles/story.{lang}.md"],
+      "deny": ["ife.json", "flow/**", "manage/**", "stories/{story}/{author}/chat.jsonl"],
       "access": "readonly",
       "cwd": "project",
       "create": "button",
