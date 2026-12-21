@@ -1,0 +1,48 @@
+{
+  "name": "xp",
+  "version": "0.1.0",
+  "languages": "languages",
+  "offStage": "[OFFTOP]",
+  "chats": {
+    "manage": {
+      "path": "manage/{author}/chat.jsonl",
+      "rules": "roles/manage.{lang}.md",
+      "access": "readwrite",
+      "cwd": "project",
+      "create": "auto",
+      "commands": ["model"]
+    },
+    "story": {
+      "path": "stories/{story}/{author}/chat.jsonl",
+      "rules": "FLOW.{lang}.md",
+      "access": "readonly",
+      "cwd": "project",
+      "create": "button",
+      "commands": ["story", "apply", "test", "experiment"]
+    },
+    "experiment": {
+      "path": "stories/{story}/{author}/experiments/{name}/chat.jsonl",
+      "rules": "roles/experimenter.{lang}.md",
+      "access": "readwrite",
+      "cwd": "copy",
+      "create": ["button", "command"],
+      "parent": "story",
+      "commands": []
+    }
+  },
+  "commands": {
+    "story": "/story",
+    "apply": "/apply",
+    "test": "/test",
+    "experiment": "/experiment"
+  },
+  "files": {
+    "story": "stories/{story}/story.md",
+    "run": "stories/{story}/{author}/runs/{n}-{kind}.md",
+    "copy": "/tmp/ife/{project}/{story}/{author}/{name}"
+  },
+  "tests": {
+    "setting": "tests",
+    "timeout": 300000
+  }
+}
