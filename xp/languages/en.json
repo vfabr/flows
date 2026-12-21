@@ -4,5 +4,6 @@
   "runsNote": "[IFE: there were runs since your last answer, read their results:\n{runs}]\n\n{text}",
   "applyLine": "run {n}: diff {result} → {file}",
   "testsLine": "run {n}: tests {result} → {file}",
-  "experimentSent": "experiment {name}: question sent → {chat}"
+  "experimentSent": "experiment {name}: question sent → {chat}",
+  "kind_manage": "management"
 }

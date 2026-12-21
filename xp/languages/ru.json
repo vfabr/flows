@@ -4,5 +4,6 @@
   "runsNote": "[IFE: с твоего прошлого ответа были запуски, прочитай их результаты:\n{runs}]\n\n{text}",
   "applyLine": "запуск {n}: diff {result} → {file}",
   "testsLine": "запуск {n}: тесты {result} → {file}",
-  "experimentSent": "эксперимент {name}: вопрос отправлен → {chat}"
+  "experimentSent": "эксперимент {name}: вопрос отправлен → {chat}",
+  "kind_manage": "управление"
 }
