@@ -1,12 +1,12 @@
 {
   "name": "xp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "languages": "languages",
   "offStage": "[OFFTOP]",
   "chats": {
     "manage": {
       "path": "manage/{author}/chat.jsonl",
-      "rules": "roles/manage.{lang}.md",
+      "rules": ["FLOW.{lang}.md", "roles/manage.{lang}.md"],
       "access": "readwrite",
       "cwd": "project",
       "create": "auto",
@@ -22,7 +22,7 @@
     },
     "experiment": {
       "path": "stories/{story}/{author}/experiments/{name}/chat.jsonl",
-      "rules": "roles/experimenter.{lang}.md",
+      "rules": ["FLOW.{lang}.md", "roles/experimenter.{lang}.md"],
       "access": "readwrite",
       "cwd": "copy",
       "create": ["button", "command"],

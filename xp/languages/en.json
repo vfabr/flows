@@ -5,5 +5,14 @@
   "applyLine": "run {n}: diff {result} → {file}",
   "testsLine": "run {n}: tests {result} → {file}",
   "experimentSent": "experiment {name}: question sent → {chat}",
-  "kind_manage": "management"
+  "kind_manage": "management",
+  "goals": {
+    "manage": "project management: commits, dependencies, settings, service files. Code and tests are not changed here.",
+    "story": "developing a story in a pair: test, code, cleanup. Code changes only through a diff and /apply.",
+    "experiment": "experiment: a spike inside a story on its own copy of the code. Code from here does not go into the project."
+  },
+  "welcome": "This is the chat \"{label}\" — {goal}",
+  "tell": "Briefly tell me what this chat is, how to work in it and which commands it has. x10",
+  "hint": "[IFE: the human has hints on. You are in the chat \"{label}\": {goal}\nIf the human does not know the rules, start with the essentials in plain words, then get to work. If the human goes the wrong way, explain why you think so and what the rules say to do.]\n\n{text}",
+  "remind": "[chat \"{label}\": {goal} Off the chat's topic — start the answer with {mark}]\n\n{text}"
 }
