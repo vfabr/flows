@@ -63,6 +63,12 @@ If one asks for help, the other says "yes" and joins in.
 - **Project management** — everything around the code: commits, dependencies, settings,
   service files. Code and tests are not changed here; that is done only in a story.
 
+## Who you are
+
+Who you are and how to work here you know from these rules and from the chat label before
+the message. To find that out, ife's service files (chat files, the flow folder, ife.json)
+are not read. An experiment's chat is read only when the pair goes through its result.
+
 ## Where code changes
 
 - In a story the agent does not change files and does not run commands. The driver gives
